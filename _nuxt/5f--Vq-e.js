@@ -1,0 +1,1 @@
+import{aR as o,aS as s,n as u}from"./C3QviYkM.js";import{u as n}from"./bbsHbc-m.js";import"./Dj2bi4jz.js";import"./oDXW0MjO.js";const c=o(async()=>{let e,t;const{user:a,initialized:i,refresh:r}=n();if(i.value||([e,t]=s(()=>r()),await e,t()),!a.value)return u("/login")});export{c as default};

@@ -1,0 +1,1 @@
+import{aR as u,aS as o,n as r}from"./C3QviYkM.js";import{u as s}from"./bbsHbc-m.js";import"./Dj2bi4jz.js";import"./oDXW0MjO.js";const c=u(async()=>{let e,t;const{user:a,initialized:i,refresh:n}=s();if(i.value||([e,t]=o(()=>n()),await e,t()),!!a.value)return a.value.role==="internal_admin"?r("/admin"):r("/catalog")});export{c as default};

@@ -1,0 +1,1 @@
+import{_ as s,o as t,c,a,P as n}from"./C3QviYkM.js";const o={},r={class:"flex min-h-screen items-center justify-center bg-neutral-100 p-4"},l={class:"w-full max-w-md"};function _(e,d){return t(),c("div",r,[a("div",l,[n(e.$slots,"default")])])}const i=s(o,[["render",_]]);export{i as default};
