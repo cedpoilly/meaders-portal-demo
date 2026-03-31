@@ -1,0 +1,43 @@
+{
+  "name": "meaders-portal",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "nuxt dev",
+    "dev:demo": "DEMO_MODE=true nuxt dev",
+    "build": "nuxt build",
+    "build:demo": "DEMO_MODE=true nuxt build",
+    "generate:demo": "DEMO_MODE=true nuxt generate",
+    "preview": "nuxt preview",
+    "preview:demo": "DEMO_MODE=true nuxt preview",
+    "prepare": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "tsx scripts/seed.ts",
+    "worker:erp": "tsx worker/erp-export-worker.ts"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.3.0",
+    "argon2": "^0.44.0",
+    "drizzle-orm": "^0.44.5",
+    "nuxt": "^4.2.0",
+    "postgres": "^3.4.7",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.99",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "@vue/language-core": "^3.2.6",
+    "drizzle-kit": "^0.31.4",
+    "tailwindcss": "^4.2.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "unplugin-vue-router": "^0.19.2",
+    "vue-tsc": "^3.2.6"
+  }
+}

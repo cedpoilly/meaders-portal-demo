@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-neutral-50 text-neutral-900;
+}
+
+.route-fade-enter-active,
+.route-fade-leave-active {
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.route-fade-enter-from,
+.route-fade-leave-to {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-fade-enter-active,
+  .route-fade-leave-active {
+    transition: none;
+  }
+}
+
+.touch-button {
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+.touch-button[data-slot="base"],
+.touch-button [data-slot="base"] {
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+.touch-icon-button {
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0.75rem;
+}
+
+.touch-icon-button[data-slot="base"],
+.touch-icon-button [data-slot="base"] {
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0.75rem;
+}
+
+.touch-field {
+  min-height: 3rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.touch-field[data-slot="base"],
+.touch-field [data-slot="base"] {
+  min-height: 3rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.touch-select {
+  min-height: 3rem;
+  padding: 0.75rem 2.75rem 0.75rem 1rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.touch-select[data-slot="base"],
+.touch-select [data-slot="base"] {
+  min-height: 3rem;
+  padding: 0.75rem 2.75rem 0.75rem 1rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.touch-textarea {
+  min-height: 7rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.touch-textarea[data-slot="base"],
+.touch-textarea [data-slot="base"] {
+  min-height: 7rem;
+  padding: 0.875rem 1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.touch-native-field {
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.touch-row {
+  min-height: 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .touch-button {
+    min-height: 2.75rem;
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+  }
+
+  .touch-button[data-slot="base"],
+  .touch-button [data-slot="base"] {
+    min-height: 2.75rem;
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+  }
+
+  .touch-icon-button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.625rem;
+  }
+
+  .touch-icon-button[data-slot="base"],
+  .touch-icon-button [data-slot="base"] {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.625rem;
+  }
+
+  .touch-field,
+  .touch-select,
+  .touch-native-field {
+    min-height: 2.75rem;
+    font-size: 0.9375rem;
+  }
+
+  .touch-field[data-slot="base"],
+  .touch-field [data-slot="base"],
+  .touch-select[data-slot="base"],
+  .touch-select [data-slot="base"],
+  .touch-textarea[data-slot="base"],
+  .touch-textarea [data-slot="base"] {
+    font-size: 0.9375rem;
+  }
+}
